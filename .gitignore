@@ -1,0 +1,9 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.log
+
+# Local data files used by the original notebook
+/Acidobateriota.tsv
+/Acidobacteriota.fasta
