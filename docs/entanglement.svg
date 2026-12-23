@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" role="img" aria-labelledby="title desc">
+  <title id="title">Tanglegram entanglement against the taxonomy control</title>
+  <desc id="desc">ProtVec 0 scored 0.16, ProtVec 1 scored 0.19, Word2Vec CBOW scored 0.31 and Word2Vec Skip-gram scored 0.33. Lower scores mean closer leaf order.</desc>
+  <rect width="840" height="290" rx="12" fill="#f5f8fc"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#152d48">
+    <text x="30" y="42" font-weight="700" font-size="23">Entanglement against the taxonomy control</text>
+    <path stroke="#d1dce7" stroke-width="1.5" d="M260 62V240 M395 62V240 M530 62V240 M665 62V240 M800 62V240"/>
+    <text x="30" y="91">ProtVec 0</text>
+    <text x="30" y="135">ProtVec 1</text>
+    <text x="30" y="179">Word2Vec CBOW</text>
+    <text x="30" y="223">Word2Vec Skip-gram</text>
+    <g stroke-width="20">
+      <path stroke="#0c766f" d="M260 84h216 M260 128h256.5"/>
+      <path stroke="#425b94" d="M260 172h418.5 M260 216h445.5"/>
+    </g>
+    <g font-weight="700">
+      <text x="488" y="91">0.16</text>
+      <text x="529" y="135">0.19</text>
+      <text x="691" y="179">0.31</text>
+      <text x="718" y="223">0.33</text>
+    </g>
+    <g text-anchor="middle" font-size="17" fill="#425870">
+      <text x="260" y="265">0</text>
+      <text x="395" y="265">0.10</text>
+      <text x="530" y="265">0.20</text>
+      <text x="665" y="265">0.30</text>
+      <text x="800" y="265">0.40</text>
+    </g>
+  </g>
+</svg>
