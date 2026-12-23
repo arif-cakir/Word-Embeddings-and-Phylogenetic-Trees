@@ -6,9 +6,18 @@ How closely do trees built from DNA sequences resemble a tree built from taxonom
 
 **The label order was closer to the reference for ProtVec than for Word2Vec in this run.** A tanglegram connects matching labels across two trees. Lower entanglement means those labels end up in more similar positions after the branches are reordered.
 
-![Entanglement against the taxonomy control. ProtVec 0 scored 0.16, ProtVec 1 scored 0.19, Word2Vec CBOW scored 0.31 and Word2Vec Skip-gram scored 0.33.](docs/entanglement.svg)
+[![The original tanglegram connects the same 51 records in the taxonomy control on the left and ProtVec 0 on the right.](docs/control-vs-protvec-0.png)](docs/control-vs-protvec-0.png)
 
-*The scores come from the saved notebook. The figure labeled “ProtVec 2” against the control repeats the ProtVec 0 input, so it is omitted here.*
+*Taxonomy control (left) and ProtVec 0 (right), from the 2024 notebook. [View the corresponding CBOW figure](docs/control-vs-cbow.png).*
+
+| Comparison with the taxonomy control | Entanglement |
+| --- | ---: |
+| ProtVec 0 | 0.16 |
+| ProtVec 1 | 0.19 |
+| Word2Vec CBOW | 0.31 |
+| Word2Vec Skip-gram | 0.33 |
+
+The original ProtVec 2 comparison reused the ProtVec 0 tree. The updated code selects ProtVec 2 by name. The table includes only the four distinct comparisons in the saved run.
 
 ## What I compared
 
@@ -27,7 +36,7 @@ I used Biopython and pandas to work with NCBI records. For each embedding method
 - **[Notebook](Word%20Embeddings%20and%20Phylogenetic%20Trees%20Application.ipynb)** · Section 5 shows all six trees. Section 6 shows the comparisons and the logged scores.
 - **[Thesis](Word%20Embeddings%20and%20Phylogenetic%20Trees.pdf)** · Pages 14–18 describe the experiment. Pages 19–23 compare the trees. The appendix includes the code and figures.
 
-The notebook preserves the outputs from Python 3.9.18. The original NCBI table (`Acidobateriota.tsv`, as spelled in the code) is missing from this repository. You can inspect all six trees without installing anything. A full rerun requires the missing table and compatible library versions.
+The notebook preserves the outputs from Python 3.9.18. The original NCBI table (`Acidobateriota.tsv`, as spelled in the code) is missing from this repository. You can inspect all six trees without installing anything. A full rerun requires that table, compatible library versions and an NCBI contact address in the `NCBI_EMAIL` environment variable.
 
 ## Thesis and earlier work
 
